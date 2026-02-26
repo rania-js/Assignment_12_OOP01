@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Assignment/Assignment.csproj" />
+  <Project Path="Calculator/Calculator.csproj" Id="88d8919e-d609-43bc-9aea-9cdcbe452d3f" />
+</Solution>
